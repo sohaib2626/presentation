@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Adoption at VFSTR - Academic Council Presentation</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- tsparticles for futuristic background -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-engine@2/tsparticles.engine.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-basic@2/tsparticles.basic.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-interaction-particles-links@2/tsparticles.interaction.particles.links.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-move-base@2/tsparticles.move.base.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-shape-circle@2/tsparticles.shape.circle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-updater-color@2/tsparticles.updater.color.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-updater-opacity@2/tsparticles.updater.opacity.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-updater-size@2/tsparticles.updater.size.min.js"></script>
+  <!-- Vanilla Tilt for interactive 3D cards -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+</head>
+
+<body>
+  <!-- Particle Background -->
+  <div id="tsparticles"></div>
+  
+  <div id="app-container">
+    <!-- Progress Bar -->
+    <div id="progress-bar-container">
+      <div id="progress-bar"></div>
+    </div>
+
+
+    <!-- Main Content (Slides) -->
+    <main id="main-content">
+      <div id="univ-logo">
+        <img src="logo.png" alt="VFSTR Logo" style="height: 100%; object-fit: contain;">
+      </div>
+
+      <!-- Slide 1 -->
+      <section class="slide active">
+        <div class="hero-content">
+          <span class="slide-subtitle" style="font-size: 1.1rem; color: var(--accent-cyan);">45<sup>th</sup> Academic Council
+            &nbsp;|&nbsp; 11<sup>th</sup> April 2026</span>
+          <h1 class="hero-title">VFSTR AI Adoption <span class="gradient-text">Initiative</span></h1>
+          <p class="hero-subtitle" style="margin-bottom: 2rem;">Reimagining University Education for the Age of Agentic AI</p>
+          <div
+            style="margin-top: 2rem; text-align: center; background: var(--glass-bg); padding: 1.5rem 3rem; border-radius: 12px; border: 1px solid var(--glass-border);">
+            <p
+              style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">
+              Presented by</p>
+            <p style="font-size: 1.3rem; color: var(--text-primary); font-weight: 600; margin-bottom: 0.2rem;">Dr.
+              Jyostna Devi Bodapati</p>
+            <p style="font-size: 1rem; color: var(--accent-cyan);">Track Owner, AI Adoption</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 2 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">02 / Vision and Mission</span>
+          <h2 class="slide-title">Vision and <span class="gradient-text">Mission</span></h2>
+        </div>
+        <div style="display:flex; flex-direction:column; gap: 1rem; flex:1; padding: 0.5rem 0;">
+          <div class="glass-card" style="width: 100%; border-left: 4px solid var(--accent-cyan); padding: 1.5rem 2rem;">
+            <h3 style="font-size: 1.3rem; margin-bottom: 0.8rem; color: var(--accent-cyan);">The Vision</h3>
+            <p style="font-size: 1.1rem; color: var(--text-primary); line-height: 1.6; font-weight: 500;">
+              To develop AI-ready graduates and establish a sustainable, AI-driven institutional ecosystem that leads in education, research, and innovation.
+            </p>
+          </div>
+          <div class="glass-card" style="width: 100%; border-left: 4px solid var(--accent-purple); padding: 1.5rem 2rem;">
+            <h3 style="font-size: 1.3rem; margin-bottom: 1rem; color: var(--accent-purple); display: flex; align-items: center; gap: 0.5rem;">
+               The Mission 🚀
+            </h3>
+            <p style="font-size: 1.05rem; margin-bottom: 1.2rem; color: var(--text-primary); font-weight: 600;">
+              To drive a holistic university-wide AI transformation through four strategic pillars:
+            </p>
+            <ul class="styled-list" style="font-size: 1rem;">
+              <li style="margin-bottom: 0.8rem;">🎓 &nbsp;<strong>Students:</strong> Embed an Agentic AI competency framework to build future-ready, AI-enabled professionals.</li>
+              <li style="margin-bottom: 0.8rem;">👩‍🏫 &nbsp;<strong>Faculty:</strong> Transform teaching, pedagogy, and research through structured AI adoption and continuous upskilling.</li>
+              <li style="margin-bottom: 0.8rem;">🔬 &nbsp;<strong>Research &amp; Innovation:</strong> Accelerate AI-driven research, innovation, and establish Centers of Excellence (CoEs).</li>
+              <li>💼 &nbsp;<strong>Administration &amp; Institution Operations:</strong> Enable smart, AI-powered institutional operations to enhance efficiency, decision-making, and productivity.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">03 / The Strategic Imperative</span>
+          <h2 class="slide-title">Why AI Adoption is <span class="gradient-text">Non-Negotiable</span></h2>
+          <p style="color: var(--text-secondary); margin-top: 0.5rem; font-weight: 500;">The shift redefining education, research, and workforce readiness</p>
+        </div>
+        <div class="grid-2">
+          <div class="glass-card">
+            <i data-lucide="globe" style="color: var(--accent-cyan); width: 28px; height: 28px; margin-bottom: 0.5rem;"></i>
+            <h3>Global Talent Shift</h3>
+            <p style="margin-top: 0.5rem;">The future workforce is defined by the ability to think, decide, and act with AI, augmenting human intelligence across every profession.</p>
+          </div>
+          <div class="glass-card">
+            <i data-lucide="building-2" style="color: var(--accent-purple); width: 28px; height: 28px; margin-bottom: 0.5rem;"></i>
+            <h3>Institutional Relevance</h3>
+            <p style="margin-top: 0.5rem;">AI is not an addition to education—it is redefining it. Institutions that lead this shift will define the future; others will follow.</p>
+          </div>
+          <div class="glass-card">
+            <i data-lucide="graduation-cap" style="color: var(--accent-cyan); width: 28px; height: 28px; margin-bottom: 0.5rem;"></i>
+            <h3>Holistic Need — Beyond Computing</h3>
+            <p style="margin-top: 0.5rem;">AI is becoming a foundational layer across all disciplines, transforming how knowledge is applied, extended, and innovated.</p>
+          </div>
+          <div class="glass-card">
+            <i data-lucide="lightbulb" style="color: var(--accent-purple); width: 28px; height: 28px; margin-bottom: 0.5rem;"></i>
+            <h3>Research &amp; Innovation Acceleration</h3>
+            <p style="margin-top: 0.5rem;">AI is driving a shift toward data-driven discovery and computational research, enabling breakthroughs through modeling, simulation, and intelligent systems.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">04 / Strategy</span>
+          <h2 class="slide-title">Strategic <span class="gradient-text">Execution</span></h2>
+        </div>
+        <div class="grid-2" style="margin-top: 1rem; align-items: start;">
+          <div class="glass-card" style="border-left: 4px solid var(--accent-cyan); padding: 2.5rem 2rem;">
+            <i data-lucide="crown" style="color: var(--accent-cyan); width: 36px; height: 36px; margin-bottom: 1rem;"></i>
+            <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">Track Owners Leadership</h3>
+            <p style="font-size: 1rem; line-height: 1.6;">
+              Dedicated Track Owners lead the strategic pillars. They provide high-level leadership, ensuring accountability and structured execution of AI adoption across the university.
+            </p>
+          </div>
+          <div class="glass-card" style="border-left: 4px solid var(--accent-purple); padding: 2.5rem 2rem;">
+            <i data-lucide="users" style="color: var(--accent-purple); width: 36px; height: 36px; margin-bottom: 1rem;"></i>
+            <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">40+ AI Champions</h3>
+            <p style="font-size: 1rem; line-height: 1.6;">
+              A network of 40+ AI Champions represents all departments across the university. They act as frontline leaders, adopting AI at the first level and driving grass-root integration.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">05 / Leadership &amp; Ownership</span>
+          <h2 class="slide-title">AI Adoption <span class="gradient-text">Tracks &amp; Owners</span></h2>
+        </div>
+        <p style="margin-bottom: 0.8rem; font-size: 0.9rem;">Four strategic tracks ensure structured, accountable, and outcome-driven AI adoption across the institution:</p>
+        <div class="grid-2">
+          <div class="glass-card" style="border-left: 4px solid var(--accent-cyan);">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+              <span class="badge">Track 1</span>
+              <i data-lucide="book-open" style="color: var(--accent-cyan); width: 22px; height: 22px;"></i>
+            </div>
+            <h3 style="margin-bottom: 0.3rem;">Curriculum, Training &amp; Assessment</h3>
+            <p style="margin-bottom: 0.6rem;">Agentic AI curriculum design, course mapping, lab setup, and student evaluation frameworks.</p>
+            <div style="border-top: 1px solid var(--glass-border); padding-top: 0.6rem;">
+              <p style="color: var(--accent-cyan); font-size: 0.82rem; font-weight: 600;">Dr. K Praveen Kumar &amp; Dr. Vijaya Raghavan</p>
+            </div>
+          </div>
+          <div class="glass-card" style="border-left: 4px solid var(--accent-purple);">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+              <span class="badge">Track 2</span>
+              <i data-lucide="server" style="color: var(--accent-purple); width: 22px; height: 22px;"></i>
+            </div>
+            <h3 style="margin-bottom: 0.3rem;">Infrastructure</h3>
+            <p style="margin-bottom: 0.6rem;">GPU-enabled HPC setup, cloud subscriptions (AWS/Azure/GCP), AI tool licensing, and data repositories.</p>
+            <div style="border-top: 1px solid var(--glass-border); padding-top: 0.6rem;">
+              <p style="color: var(--accent-purple); font-size: 0.82rem; font-weight: 600;">Dr. Ch. Siva Koteswara Rao</p>
+            </div>
+          </div>
+          <div class="glass-card" style="border-left: 4px solid var(--accent-cyan);">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+              <span class="badge">Track 3</span>
+              <i data-lucide="handshake" style="color: var(--accent-cyan); width: 22px; height: 22px;"></i>
+            </div>
+            <h3 style="margin-bottom: 0.3rem;">Collaborations</h3>
+            <p style="margin-bottom: 0.6rem;">Industry partnerships, AI CoE collaborations, MoUs with technology companies, and external grants.</p>
+            <div style="border-top: 1px solid var(--glass-border); padding-top: 0.6rem;">
+              <p style="color: var(--accent-cyan); font-size: 0.82rem; font-weight: 600;">Dr. Prasad Panda</p>
+            </div>
+          </div>
+          <div class="glass-card" style="border-left: 4px solid var(--accent-purple);">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+              <span class="badge">Track 4</span>
+              <i data-lucide="users" style="color: var(--accent-purple); width: 22px; height: 22px;"></i>
+            </div>
+            <h3 style="margin-bottom: 0.3rem;">Faculty Training &amp; Adoption</h3>
+            <p style="margin-bottom: 0.6rem;">Faculty skill building through structured FDPs, AI-enabled teaching tools, and research empowerment.</p>
+            <div style="border-top: 1px solid var(--glass-border); padding-top: 0.6rem;">
+              <p style="color: var(--accent-purple); font-size: 0.82rem; font-weight: 600;">Dr. Jyostna Devi Bodapati</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">06 / Student Framework</span>
+          <h2 class="slide-title">Student Competency <span class="gradient-text">Framework</span></h2>
+        </div>
+        <div class="glass-card" style="flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 0.5rem;">
+          <img src="student_competency_flowchart.jpg" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;" alt="Student Competency Flowchart">
+        </div>
+      </section>
+
+      <!-- Slide 7 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">07 / Detailed Competency</span>
+          <h2 class="slide-title">Competency <span class="gradient-text">Level Details</span></h2>
+        </div>
+        <div class="glass-card" style="flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 0.5rem;">
+          <img src="student_competency_table.png" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;" alt="Student Competency Table">
+        </div>
+      </section>
+
+      <!-- Slide 8 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">08 / Faculty Transformations</span>
+          <h2 class="slide-title">Faculty AI <span class="gradient-text">Transformations</span></h2>
+        </div>
+        <div class="glass-card" style="flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 0.5rem;">
+          <img src="faculty_roadmap.jpg" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;" alt="Faculty Transformation Roadmap">
+        </div>
+      </section>
+
+      <!-- Slide 9 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">09 / Scholars</span>
+          <h2 class="slide-title">AI Adoption for <span class="gradient-text">Research Scholars</span></h2>
+        <div class="glass-card" style="flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 0.5rem;">
+          <img src="research_roadmap.png" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);" alt="Research Scholar AI Roadmap">
+        </div>
+      </section>
+
+      <!-- Slide 10 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">10 / Smart Institution Operations</span>
+          <h2 class="slide-title">Smart Institution <span class="gradient-text">Operations</span></h2>
+        </div>
+        <div class="grid-3">
+          <div class="glass-card">
+            <i data-lucide="users" style="color: var(--accent-purple); margin-bottom: 1rem; width: 36px; height: 36px;"></i>
+            <h3 style="margin-bottom: 1rem;">Non-Teaching Adoption</h3>
+            <ul class="styled-list">
+              <li>Automated report writing</li>
+              <li>Streamlined communication</li>
+              <li>Event content creation</li>
+            </ul>
+          </div>
+          <div class="glass-card">
+            <i data-lucide="bar-chart" style="color: var(--accent-cyan); margin-bottom: 1rem; width: 36px; height: 36px;"></i>
+            <h3 style="margin-bottom: 1rem;">Smart Institution Tools</h3>
+            <ul class="styled-list">
+              <li>AI-based attendance insights</li>
+              <li>Predictive student analytics</li>
+              <li>Resource optimization</li>
+            </ul>
+          </div>
+          <div class="glass-card">
+            <i data-lucide="bot" style="color: var(--accent-purple); margin-bottom: 1rem; width: 36px; height: 36px;"></i>
+            <h3 style="margin-bottom: 1rem;">Vignan Bot</h3>
+            <p>Institutional AI Chatbot for 24/7 informational query resolution and grievance routing.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 11 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">11 / Strategic Focus &amp; Resources</span>
+          <h2 class="slide-title">Infrastructure, Resources &amp; <span class="gradient-text">Execution Enablers</span></h2>
+        </div>
+        <div class="grid-2" style="gap: 1.5rem;">
+          <div class="glass-card" style="border-left: 4px solid var(--accent-purple);">
+            <h3 style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+              <i data-lucide="server" style="color: var(--accent-purple);"></i> Hardware &amp; Compute Need
+            </h3>
+            <ul class="styled-list" style="font-size: 0.95rem;">
+              <li><strong>GPU HPC Facility:</strong> Crucial for Level 4 / Agentic AI Model Fine-tuning.</li>
+              <li><strong>GenAI CoE Labs:</strong> High-end AI-native workstations for cross-disciplinary research.</li>
+              <li><strong>Cloud Sandbox:</strong> Institutional AWS/GCP credits for student &amp; faculty experimentation.</li>
+              <li><strong>Institutional AI Repository:</strong> Shared data assets &amp; model weights for research.</li>
+            </ul>
+          </div>
+          <div class="glass-card" style="border-left: 4px solid var(--accent-cyan);">
+            <h3 style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+              <i data-lucide="graduation-cap" style="color: var(--accent-cyan);"></i> Strategic Implementation
+            </h3>
+            <ul class="styled-list" style="font-size: 0.95rem;">
+              <li><strong>Curriculum Revision:</strong> Deep integration of AI across R25 courses &amp; departmental majors.</li>
+              <li><strong>Academic Readiness:</strong> Continuous faculty training &amp; shift to AI-native pedagogy.</li>
+              <li><strong>Student Assessment Shift:</strong> Move towards AI-assisted evaluation &amp; outcome-based tracking.</li>
+              <li><strong>Collaboration &amp; Cases:</strong> Domain projects, industry Co-branded labs &amp; global partnerships.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="glass-card" style="margin-top: 1.5rem; background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(168, 85, 247, 0.1)); padding: 1.2rem;">
+          <p style="font-size: 1rem; font-weight: 600; text-align: center; color: var(--text-primary);">
+            Core Objective: Scaling from fragmented AI usage to a high-impact, infrastructure-backed institutional innovation ecosystem.
+          </p>
+        </div>
+      </section>
+
+      <!-- Slide 12 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">12 / Roadmap</span>
+          <h2 class="slide-title">Phased <span class="gradient-text">3-Year Roadmap</span></h2>
+        </div>
+        <div class="grid-3">
+          <div class="glass-card" style="border: 1px solid var(--accent-cyan);">
+            <span class="badge">Phase 1: Literacy</span>
+            <h3>Year 1</h3>
+            <p>Rollout foundations, Tool Labs, and Faculty FDPs.</p>
+          </div>
+          <div class="glass-card">
+            <span class="badge">Phase 2: Transition</span>
+            <h3>Year 2</h3>
+            <p>AI Systems level curriculum and GPU infrastructure.</p>
+          </div>
+          <div class="glass-card" style="border: 1px solid var(--accent-purple);">
+            <span class="badge">Phase 3: Leadership</span>
+            <h3>Year 3</h3>
+            <p>Domain AI models, high-impact research, and industry hub.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 13 -->
+      <section class="slide">
+        <div class="slide-header">
+          <span class="slide-subtitle">13 / Compliance</span>
+          <h2 class="slide-title">National <span class="gradient-text">Alignment</span></h2>
+        </div>
+        <div class="grid-4" style="margin-top: 2rem;">
+          <div class="glass-card"><h3>AICTE</h3><p>Model Curriculum Sync</p></div>
+          <div class="glass-card"><h3>NEP 2020</h3><p>Technology Multi-disciplinary</p></div>
+          <div class="glass-card"><h3>Digital India</h3><p>Future Talent Ready</p></div>
+          <div class="glass-card"><h3>NAAC/NBA</h3><p>A++ OBE Mapping</p></div>
+        </div>
+      </section>
+
+      <!-- Slide 14 -->
+      <section class="slide">
+        <div class="slide-header" style="text-align: center; margin-bottom: 3rem;">
+          <span class="slide-subtitle">14 / Conclusion</span>
+          <h2 class="slide-title" style="font-size: 3.5rem;">Thank <span class="gradient-text">You!</span></h2>
+          <p style="font-size: 1.2rem; margin-top: 1rem; color: var(--text-secondary);">Questions &amp; Strategic Discussion</p>
+        </div>
+        
+        <div class="grid-2" style="margin-top: 2rem;">
+          <div class="glass-card" style="text-align: center; padding: 3rem 2rem; border-top: 4px solid var(--accent-cyan);">
+            <i data-lucide="message-square" style="width: 48px; height: 48px; color: var(--accent-cyan); margin-bottom: 1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Q &amp; A Session</h3>
+            <p style="color: var(--text-secondary); font-size: 1.1rem;">We welcome your thoughts, suggestions, and feedback on the AI Adoption Roadmap.</p>
+          </div>
+          <div class="glass-card" style="text-align: center; padding: 3rem 2rem; border-top: 4px solid var(--accent-purple);">
+            <i data-lucide="rocket" style="width: 48px; height: 48px; color: var(--accent-purple); margin-bottom: 1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">The Path Forward</h3>
+            <p style="color: var(--text-secondary); font-size: 1.1rem;">Building the future of education, research, and innovation at VFSTR together.</p>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem; opacity: 0.8;">
+          <p style="font-size: 1rem; color: var(--accent-cyan); font-weight: 700; letter-spacing: 1px; text-transform: uppercase;">
+            Towards an AI-Native VFSTR Ecosystem
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="controls">
+      <button class="btn-control" id="fullscreenBtn" title="Toggle Fullscreen">
+        <i data-lucide="maximize"></i>
+      </button>
+      <button class="btn-control" id="prevSlide" title="Previous Slide">
+        <i data-lucide="arrow-left"></i>
+      </button>
+      <button class="btn-control" id="nextSlide" title="Next Slide">
+        <i data-lucide="arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>
